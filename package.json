@@ -1,0 +1,25 @@
+{
+	"dependencies": {
+		"googleapis": "^144.0.0",
+		"mime-types": "^2.1.35",
+		"ytdlp-nodejs": "^2.3.4",
+		"dotenv": "^16.4.5"
+	},
+	"devDependencies": {
+		"typescript": "^5.9.2",
+		"vite": "^7.1.7"
+	},
+	"scripts": {
+		"dev": "vite",
+		"build": "vite build",
+		"preview": "vite preview --port 5173",
+		"drive:auth": "node ./scripts/drive-auth.mjs",
+		"drive:upload": "node ./scripts/download-and-upload.mjs",
+		"drive:syncIds": "node ./scripts/sync-drive-ids.mjs",
+		"drive:makePublic": "node ./scripts/make-public.mjs",
+		"update:descriptions": "node ./scripts/add-descriptions.mjs",
+		"zap:test": "node ./scripts/zapier-post.mjs",
+		"process:one": "node ./scripts/process-one.mjs",
+		"ytdlp:update": "node ./scripts/update-ytdlp.mjs"
+	}
+}

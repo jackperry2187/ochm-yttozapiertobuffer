@@ -1,0 +1,58 @@
+:root{
+	--bg:#0b0d10;
+	--panel:#12161c;
+	--text:#e6edf3;
+	--muted:#9aa7b2;
+	--accent:#3a86ff;
+	--border:#27313b;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+	margin:0;
+	background:var(--bg);
+	color:var(--text);
+	font:14px ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif;
+}
+.container{
+	max-width:1200px;
+	margin:24px auto;
+	padding:0 16px;
+}
+h1{font-size:22px;margin:0 0 16px}
+.controls{display:flex;gap:12px;align-items:center;margin-bottom:12px}
+.controls input{
+	background:var(--panel);
+	color:var(--text);
+	border:1px solid var(--border);
+	border-radius:6px;
+	padding:8px 10px;
+	outline:none;
+	min-width:240px;
+}
+.controls input:focus{border-color:var(--accent)}
+.table-wrapper{overflow:auto;border:1px solid var(--border);border-radius:8px;background:var(--panel)}
+
+table{width:100%;border-collapse:collapse}
+thead th{
+	position:sticky;top:0;
+	background:linear-gradient(#12161c,#0f1318);
+	color:var(--muted);
+	font-weight:600;
+	text-align:left;
+	padding:10px 12px;
+	border-bottom:1px solid var(--border);
+	white-space:nowrap;
+}
+tbody td{
+	padding:10px 12px;
+	border-bottom:1px solid var(--border);
+}
+tbody tr:hover{background:#10151b}
+.sortable{cursor:pointer}
+.sortable .arrow{opacity:.4;margin-left:6px}
+.sortable.active .arrow{opacity:1}
+
+.badge{display:inline-block;padding:2px 8px;border-radius:999px;background:#1a2330;border:1px solid var(--border);color:var(--muted)}
+
+.footer{margin-top:10px;color:var(--muted);font-size:12px}

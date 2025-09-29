@@ -1,0 +1,9 @@
+node_modules/
+.env
+credentials.json
+drive_token.json
+data.json
+downloads/
+dist/
+.DS_Store
+Thumbs.db
